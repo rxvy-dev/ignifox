@@ -1,7 +1,7 @@
 # Template file for 'ignifox-bin'  (Void Linux / Auxo, glibc)
 # Copy to void-packages/srcpkgs/ignifox-bin/template, then: ./xbps-src pkg ignifox-bin
 pkgname=ignifox-bin
-version=160.0.1
+version=161.0
 _emrel=1
 revision=1
 archs="x86_64 aarch64"
@@ -14,8 +14,8 @@ nostrip=yes
 noverifyrdeps=yes
 distfiles="${homepage}/releases/download/v${version}-${_emrel}/ignifox-${version}-${_emrel}-linux-${XBPS_TARGET_MACHINE}.tar.xz"
 case "$XBPS_TARGET_MACHINE" in
-	x86_64) checksum=184aaf998ecb6c71d6b5a921c85c93e7ab453f59b43120d21e60089368fa00a7 ;; # x86_64-sum
-	aarch64) checksum=1c4c938f1d70700ac03ced211fb05c8d4bc0dae72afe692705758eb099de887c ;; # aarch64-sum
+	x86_64) checksum=46df588fd8dcf52f4a523a4164bf7a86288f39672cec2f10d1932bf45aa2fc53 ;; # x86_64-sum
+	aarch64) checksum=05cdbbf797324248ffa817177133f724c1b1d6595f7524da425693b82c2185f8 ;; # aarch64-sum
 esac
 
 do_install() {
