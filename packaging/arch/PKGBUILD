@@ -1,7 +1,7 @@
 # Arch / EndeavourOS / Manjaro / CachyOS / Garuda
 # Maintainer: rxvy
 pkgname=ignifox-bin
-pkgver=161.0.1
+pkgver=162.0
 _emrel=1
 pkgrel=1
 pkgdesc="Telemetry-free, deeply customizable browser built on Firefox"
@@ -18,8 +18,8 @@ conflicts=('ignifox')
 options=('!strip' '!debug')
 source_x86_64=("$url/releases/download/v$pkgver-$_emrel/ignifox-$pkgver-$_emrel-linux-x86_64.tar.xz")
 source_aarch64=("$url/releases/download/v$pkgver-$_emrel/ignifox-$pkgver-$_emrel-linux-aarch64.tar.xz")
-sha256sums_x86_64=('9238ee52e1ba91002bf3eba6dc34ccb10c164aa2b8d346e251de6f29fabd8baf')
-sha256sums_aarch64=('1162415c1e3a3cc0388f1fb2ce55c6852717944b83573a1343d8a62355279336')
+sha256sums_x86_64=('a74d08a1df932edf2744de04194acaf2ab12f7414bd4117bb32f38fa26eb0c4f')
+sha256sums_aarch64=('d8a1a315704ff055ab71c5a829e6bec8c0d4b2e4b62b6afc7cebbdcc2208a2f7')
 
 package() {
   install -d "$pkgdir/opt" "$pkgdir/usr/bin"
